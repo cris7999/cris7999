@@ -1,6 +1,6 @@
 # Hi, I'm Cristian 👋
 
-Computer engineer focused on **data engineering and Big Data**, currently at **Minsait**. Based in San Fernando, Cádiz (Spain).
+Computer engineer focused on **data engineering and Big Data**.
 
 In my spare time I build things a long way from data pipelines: a PDF reader in Rust, Android apps and telemetry for electric toy cars.
 
